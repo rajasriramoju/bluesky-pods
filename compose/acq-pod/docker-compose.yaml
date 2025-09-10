@@ -203,7 +203,7 @@ services:
     environment:
       - TILED_API_KEY="ABCDABCD"
       - HTTPSERVER_API_KEY=mad
-      - BS_AGENT_STARTUP_SCRIPT_PATH=/src/bluesky-adaptive/reactive_random_walk.py
+      - BS_AGENT_STARTUP_SCRIPT_PATH=/src/bluesky-adaptive/agent.py
     volumes:
       - ../bluesky-adaptive/:/src/bluesky-adaptive/:ro
       - ../../bluesky_config/databroker/mad-tiled.yml:/usr/etc/tiled/profiles/mad-tiled.yml
